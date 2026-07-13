@@ -1,0 +1,2850 @@
+[{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6170"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0000",
+  "sender_id": "62812000000000",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20001",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6171"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0001",
+  "sender_id": "62812000000001",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20002",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6172"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0002",
+  "sender_id": "62812000000002",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20003",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6173"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0003",
+  "sender_id": "62812000000003",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20004",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6174"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0004",
+  "sender_id": "62812000000004",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20005",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6175"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0005",
+  "sender_id": "62812000000005",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20006",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.310Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6176"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0006",
+  "sender_id": "62812000000006",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20007",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6177"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0007",
+  "sender_id": "62812000000007",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20008",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6178"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0008",
+  "sender_id": "62812000000008",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20009",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6179"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0009",
+  "sender_id": "62812000000009",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20010",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617a"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0010",
+  "sender_id": "62812000000010",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20011",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617b"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0011",
+  "sender_id": "62812000000011",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20012",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617c"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0012",
+  "sender_id": "62812000000012",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20013",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617d"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0013",
+  "sender_id": "62812000000013",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20014",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617e"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0014",
+  "sender_id": "62812000000014",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20015",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b617f"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0015",
+  "sender_id": "62812000000015",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20016",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6180"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0016",
+  "sender_id": "62812000000016",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20017",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6181"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0017",
+  "sender_id": "62812000000017",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20018",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6182"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0018",
+  "sender_id": "62812000000018",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20019",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6183"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0019",
+  "sender_id": "62812000000019",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20020",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6184"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0020",
+  "sender_id": "62812000000020",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20021",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6185"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0021",
+  "sender_id": "62812000000021",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20022",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6186"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0022",
+  "sender_id": "62812000000022",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20023",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6187"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0023",
+  "sender_id": "62812000000023",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20024",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6188"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0024",
+  "sender_id": "62812000000024",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20025",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6189"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0025",
+  "sender_id": "62812000000025",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20026",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618a"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0026",
+  "sender_id": "62812000000026",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20027",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618b"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0027",
+  "sender_id": "62812000000027",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20028",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618c"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0028",
+  "sender_id": "62812000000028",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20029",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618d"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0029",
+  "sender_id": "62812000000029",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20030",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618e"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0030",
+  "sender_id": "62812000000030",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20031",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b618f"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0031",
+  "sender_id": "62812000000031",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20032",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6190"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0032",
+  "sender_id": "62812000000032",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20033",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6191"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0033",
+  "sender_id": "62812000000033",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20034",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6192"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0034",
+  "sender_id": "62812000000034",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20035",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6193"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0035",
+  "sender_id": "62812000000035",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20036",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6194"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0036",
+  "sender_id": "62812000000036",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20037",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6195"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0037",
+  "sender_id": "62812000000037",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20038",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6196"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0038",
+  "sender_id": "62812000000038",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20039",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6197"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0039",
+  "sender_id": "62812000000039",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20040",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6198"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0040",
+  "sender_id": "62812000000040",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20041",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6199"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0041",
+  "sender_id": "62812000000041",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20042",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619a"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0042",
+  "sender_id": "62812000000042",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20043",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619b"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0043",
+  "sender_id": "62812000000043",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20044",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619c"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0044",
+  "sender_id": "62812000000044",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20045",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619d"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0045",
+  "sender_id": "62812000000045",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20046",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619e"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0046",
+  "sender_id": "62812000000046",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20047",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b619f"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0047",
+  "sender_id": "62812000000047",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20048",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a0"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0048",
+  "sender_id": "62812000000048",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20049",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a1"
+  },
+  "wacall_id": "wacall-normal-20260708T062336Z-0049",
+  "sender_id": "62812000000049",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20050",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:24:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a2"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0050",
+  "sender_id": "62812000000050",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20051",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a3"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0051",
+  "sender_id": "62812000000051",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20052",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a4"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0052",
+  "sender_id": "62812000000052",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20053",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a5"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0053",
+  "sender_id": "62812000000053",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20054",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a6"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0054",
+  "sender_id": "62812000000054",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20055",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a7"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0055",
+  "sender_id": "62812000000055",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20056",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a8"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0056",
+  "sender_id": "62812000000056",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20057",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61a9"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0057",
+  "sender_id": "62812000000057",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20058",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61aa"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0058",
+  "sender_id": "62812000000058",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20059",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ab"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0059",
+  "sender_id": "62812000000059",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20060",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ac"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0060",
+  "sender_id": "62812000000060",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20061",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ad"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0061",
+  "sender_id": "62812000000061",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20062",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ae"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0062",
+  "sender_id": "62812000000062",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20063",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61af"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0063",
+  "sender_id": "62812000000063",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20064",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b0"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0064",
+  "sender_id": "62812000000064",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20065",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b1"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0065",
+  "sender_id": "62812000000065",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20066",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b2"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0066",
+  "sender_id": "62812000000066",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20067",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b3"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0067",
+  "sender_id": "62812000000067",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20068",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b4"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0068",
+  "sender_id": "62812000000068",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20069",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b5"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0069",
+  "sender_id": "62812000000069",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20070",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b6"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0070",
+  "sender_id": "62812000000070",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20071",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b7"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0071",
+  "sender_id": "62812000000071",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20072",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b8"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0072",
+  "sender_id": "62812000000072",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20073",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61b9"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0073",
+  "sender_id": "62812000000073",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20074",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ba"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0074",
+  "sender_id": "62812000000074",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20075",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61bb"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0075",
+  "sender_id": "62812000000075",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20076",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61bc"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0076",
+  "sender_id": "62812000000076",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20077",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61bd"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0077",
+  "sender_id": "62812000000077",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20078",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61be"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0078",
+  "sender_id": "62812000000078",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20079",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61bf"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0079",
+  "sender_id": "62812000000079",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20080",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c0"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0080",
+  "sender_id": "62812000000080",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20081",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c1"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0081",
+  "sender_id": "62812000000081",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20082",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c2"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0082",
+  "sender_id": "62812000000082",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20083",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c3"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0083",
+  "sender_id": "62812000000083",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20084",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c4"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0084",
+  "sender_id": "62812000000084",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20085",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c5"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0085",
+  "sender_id": "62812000000085",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20086",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c6"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0086",
+  "sender_id": "62812000000086",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20087",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c7"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0087",
+  "sender_id": "62812000000087",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20088",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c8"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0088",
+  "sender_id": "62812000000088",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20089",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61c9"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0089",
+  "sender_id": "62812000000089",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20090",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ca"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0090",
+  "sender_id": "62812000000090",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20091",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61cb"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0091",
+  "sender_id": "62812000000091",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20092",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61cc"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0092",
+  "sender_id": "62812000000092",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20093",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61cd"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0093",
+  "sender_id": "62812000000093",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20094",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ce"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0094",
+  "sender_id": "62812000000094",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20095",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61cf"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0095",
+  "sender_id": "62812000000095",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20096",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d0"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0096",
+  "sender_id": "62812000000096",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20097",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d1"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0097",
+  "sender_id": "62812000000097",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20098",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d2"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0098",
+  "sender_id": "62812000000098",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20099",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d3"
+  },
+  "wacall_id": "wacall-nortp-20260708T062336Z-0099",
+  "sender_id": "62812000000099",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20100",
+  "status": "unconnected",
+  "alert_sent": true,
+  "alert_attempts": 1,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  },
+  "alert_sent_at": {
+    "$date": "2026-07-08T06:25:06.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d4"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0100",
+  "sender_id": "62812000000100",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20101",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d5"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0101",
+  "sender_id": "62812000000101",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20102",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d6"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0102",
+  "sender_id": "62812000000102",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20103",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d7"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0103",
+  "sender_id": "62812000000103",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20104",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d8"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0104",
+  "sender_id": "62812000000104",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20105",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61d9"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0105",
+  "sender_id": "62812000000105",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20106",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61da"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0106",
+  "sender_id": "62812000000106",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20107",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61db"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0107",
+  "sender_id": "62812000000107",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20108",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61dc"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0108",
+  "sender_id": "62812000000108",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20109",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61dd"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0109",
+  "sender_id": "62812000000109",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20110",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61de"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0110",
+  "sender_id": "62812000000110",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20111",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61df"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0111",
+  "sender_id": "62812000000111",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20112",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e0"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0112",
+  "sender_id": "62812000000112",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20113",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e1"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0113",
+  "sender_id": "62812000000113",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20114",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e2"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0114",
+  "sender_id": "62812000000114",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20115",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e3"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0115",
+  "sender_id": "62812000000115",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20116",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e4"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0116",
+  "sender_id": "62812000000116",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20117",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e5"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0117",
+  "sender_id": "62812000000117",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20118",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e6"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0118",
+  "sender_id": "62812000000118",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20119",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e7"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0119",
+  "sender_id": "62812000000119",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20120",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e8"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0120",
+  "sender_id": "62812000000120",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20121",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61e9"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0121",
+  "sender_id": "62812000000121",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20122",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ea"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0122",
+  "sender_id": "62812000000122",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20123",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61eb"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0123",
+  "sender_id": "62812000000123",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20124",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ec"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0124",
+  "sender_id": "62812000000124",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20125",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ed"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0125",
+  "sender_id": "62812000000125",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20126",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ee"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0126",
+  "sender_id": "62812000000126",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20127",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ef"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0127",
+  "sender_id": "62812000000127",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20128",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f0"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0128",
+  "sender_id": "62812000000128",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20129",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f1"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0129",
+  "sender_id": "62812000000129",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20130",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f2"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0130",
+  "sender_id": "62812000000130",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20131",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f3"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0131",
+  "sender_id": "62812000000131",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20132",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f4"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0132",
+  "sender_id": "62812000000132",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20133",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f5"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0133",
+  "sender_id": "62812000000133",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20134",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f6"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0134",
+  "sender_id": "62812000000134",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20135",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f7"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0135",
+  "sender_id": "62812000000135",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20136",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f8"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0136",
+  "sender_id": "62812000000136",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20137",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61f9"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0137",
+  "sender_id": "62812000000137",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20138",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61fa"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0138",
+  "sender_id": "62812000000138",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20139",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61fb"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0139",
+  "sender_id": "62812000000139",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20140",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61fc"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0140",
+  "sender_id": "62812000000140",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20141",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61fd"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0141",
+  "sender_id": "62812000000141",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20142",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61fe"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0142",
+  "sender_id": "62812000000142",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20143",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b61ff"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0143",
+  "sender_id": "62812000000143",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20144",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6200"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0144",
+  "sender_id": "62812000000144",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20145",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6201"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0145",
+  "sender_id": "62812000000145",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20146",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6202"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0146",
+  "sender_id": "62812000000146",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20147",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6203"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0147",
+  "sender_id": "62812000000147",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20148",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6204"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0148",
+  "sender_id": "62812000000148",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20149",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a4decea78de67c1ea2b6205"
+  },
+  "wacall_id": "wacall-delayedrtp-20260708T062336Z-0149",
+  "sender_id": "62812000000149",
+  "meta_media_rtp": "57.144.101.35.1234",
+  "janus_media_rtp": "172.30.5.59.20150",
+  "status": "connected",
+  "alert_sent": false,
+  "alert_attempts": 0,
+  "created_at": {
+    "$date": "2026-07-08T06:23:38.311Z"
+  },
+  "updated_at": {
+    "$date": "2026-07-08T06:25:06.842Z"
+  }
+}]
